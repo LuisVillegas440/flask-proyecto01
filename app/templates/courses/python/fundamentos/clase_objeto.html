@@ -1,0 +1,69 @@
+<section class="section" id="clase-objeto">
+    <div class="section__meta">Leccion 3</div>
+    <h3>Diferencia entre clase y objeto</h3>
+    <p>
+En Programación Orientada a Objetos, una clase y un objeto están relacionados, pero no significan lo mismo. La clase funciona como una plantilla o modelo que define las características y comportamientos que tendrán los objetos. En cambio, un objeto es una instancia creada a partir de esa clase, es decir, un elemento real con valores propios.
+    </p>
+    <p>
+        Por ejemplo, si existe una clase llamada Persona, esta puede definir atributos como:
+    </p>
+
+    <strong>
+        <ul class="section__list">
+        <li>Nombre</li>
+        <li>Edad</li>
+
+    </ul>
+    </strong>
+    <br>
+    <p>Y metodos como:</p>
+    <strong>
+        <ul class="section__list">
+        <li>Saludar</li>
+        <li>Mostrar informacion</li>
+
+    </ul>
+    </strong>
+    <br>
+    <p>A partir de esa clase se pueden crear diferentes objetos, por ejemplo:</p>
+    <strong>
+        <ul class="section__list">
+        <li>Ana, 20 años</li>
+        <li>Carlos, 25 años</li>
+        <li>María, 19 años</li>
+    </ul>
+    </strong>
+    <br>
+    <p>A continuacion haremos el codigo:</p>
+    <div class="code-demo">
+        <div class="code-demo__header">
+            <span class="code-demo__file">persona.py</span>
+            <span class="code-demo__tag">Clase, atributos y metodo</span>
+        </div>
+
+        <pre class="code-block"><code>class Persona:
+    def __init__(self, nombre, edad):
+        self.nombre = nombre
+        self.edad = edad
+
+    def saludar(self):
+        return f"Hola, soy {self.nombre} y tengo {self.edad} anos"
+
+    def mostrar_informacion(self):
+        return f"Nombre: {self.nombre}, Edad: {self.edad}"
+
+    
+persona_1 = Persona("Ana", 20)
+persona_2 = Persona("Carlos", 25)
+persona_3 = Persona("Maria", 19)
+
+print(persona_1.saludar())
+print(persona_1.mostrar_informacion())</code></pre>
+
+    </div>
+
+    <div class="note">
+        <strong>Idea clave:</strong>
+        La clase define cómo serán los objetos, mientras que los objetos son ejemplos reales creados a partir de esa definición.
+    </div>
+</section>

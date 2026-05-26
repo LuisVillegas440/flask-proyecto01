@@ -1,0 +1,11 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}{{ active_module.title }} | Python Campus{% endblock %}
+
+{% block content %}
+    <article class="lesson">
+        {% for section in active_module.sections %}
+            {% include section.template %}
+        {% endfor %}
+    </article>
+{% endblock %}

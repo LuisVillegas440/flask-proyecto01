@@ -1,0 +1,27 @@
+<section class="section" id="ejemplo-practico">
+    <div class="section__meta">Practica guiada</div>
+    <h3>Mini evaluador de progreso</h3>
+    <p>
+        Mezclar condicionales y bucles te permite crear pequenas reglas de negocio.
+        En el siguiente caso se revisa una lista de actividades completadas y se
+        calcula un mensaje personalizado.
+    </p>
+
+    <pre class="code-block"><code>actividades = [True, True, False, True]
+completadas = 0
+
+for actividad in actividades:
+    if actividad:
+        completadas += 1
+
+porcentaje = completadas / len(actividades) * 100
+
+if porcentaje == 100:
+    estado = "Unidad completada"
+elif porcentaje >= 60:
+    estado = "Buen avance"
+else:
+    estado = "Sigue practicando"
+
+print(f"Progreso: {porcentaje:.0f}% - {estado}")</code></pre>
+</section>

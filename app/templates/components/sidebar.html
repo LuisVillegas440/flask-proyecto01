@@ -1,0 +1,38 @@
+<!-- Sidebar fijo con navegacion por bloques desplegables -->
+<aside class="sidebar" aria-label="Menu principal">
+    <div class="brand">
+        <span class="brand__mark">Py</span>
+        <div>
+            <p class="brand__label">Python Campus</p>
+            <p class="brand__title">Curso esencial</p>
+        </div>
+    </div>
+
+    <nav class="course-nav">
+        {% for module in modules %}
+            <details class="nav-group" {% if module.slug == active_module.slug %}open{% endif %}>
+                <summary>
+                    <span class="nav-group__number">{{ module.number }}</span>
+                    <a
+                        class="nav-group__title {% if module.slug == active_module.slug %}is-current{% endif %}"
+                        href="{{ url_for('course_module', module_slug=module.slug) }}#{{ module.sections[0].id }}"
+                    >
+                        {{ module.title }}
+                    </a>
+                </summary>
+                <ul>
+                    {% for section in module.sections %}
+                        <li>
+                            <a
+                                href="{{ url_for('course_module', module_slug=module.slug) }}#{{ section.id }}"
+                                data-section-link="{{ section.id }}"
+                            >
+                                {{ section.label }}
+                            </a>
+                        </li>
+                    {% endfor %}
+                </ul>
+            </details>
+        {% endfor %}
+    </nav>
+</aside>

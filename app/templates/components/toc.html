@@ -1,0 +1,12 @@
+<!-- Panel derecho con indice visual del modulo activo -->
+<aside class="toc" aria-label="Contenido de la leccion">
+    <div class="toc__box">
+        <p class="toc__title">{{ active_module.title }}</p>
+
+        {% for section in active_module.sections %}
+            <a href="#{{ section.id }}" data-section-link="{{ section.id }}">
+                {{ section.label }}
+            </a>
+        {% endfor %}
+    </div>
+</aside>

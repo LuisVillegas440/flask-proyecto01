@@ -1,0 +1,50 @@
+<section class="section" id="clase-persona">
+    <div class="section__meta">Leccion 2</div>
+    <h3>Clase Persona</h3>
+    <p>
+        En Programacion Orientada a Objetos, una clase permite definir las
+        caracteristicas y comportamientos que tendran los objetos creados a partir
+        de ella. En este ejemplo se crea una clase llamada <code>Persona</code>
+        para guardar datos basicos y ejecutar una accion simple.
+    </p>
+
+    <div class="code-demo">
+        <div class="code-demo__header">
+            <span class="code-demo__file">persona.py</span>
+            <span class="code-demo__tag">Clase, atributos y metodo</span>
+        </div>
+
+        <pre class="code-block"><code>class Persona:
+    def __init__(self, nombre, edad):
+        self.nombre = nombre
+        self.edad = edad
+
+    def saludar(self):
+        return f"Hola, soy {self.nombre} y tengo {self.edad} anos"
+
+    
+persona_1 = Persona("Ana", 25)
+
+print(persona_1.saludar())</code></pre>
+
+        <div class="code-demo__explain">
+            <div class="code-demo__point">
+                <strong><code>class Persona</code></strong>
+                <p>Define el molde que usaran todos los objetos de tipo persona.</p>
+            </div>
+            <div class="code-demo__point">
+                <strong><code>__init__</code></strong>
+                <p>Inicializa cada objeto con los valores de nombre y edad.</p>
+            </div>
+            <div class="code-demo__point">
+                <strong><code>saludar()</code></strong>
+                <p>Es un metodo que devuelve un mensaje usando los datos del objeto.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="note">
+        <strong>Idea clave:</strong>
+        Una clase define la estructura y los objetos representan ejemplos reales creados a partir de ella.
+    </div>
+</section>
